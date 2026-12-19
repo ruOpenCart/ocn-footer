@@ -4,7 +4,7 @@
 
 Модуль работает со штатной темой OpenCart (Bootstrap 5) и с темой AI Simple. Разметка штатной темы использует собственные классы `ocn-footer*` поверх Bootstrap и не зависит от классов других тем. AI Simple рисует подвал своим шаблоном по тем же настройкам.
 
-Номер версии и совместимость — по [правилам OCN](../VERSIONING.md).
+Номер версии и совместимость — по [правилам OCN](https://github.com/ruOpenCart/opencart/blob/4.x.x.x-ru/ocn/VERSIONING.md).
 
 ## Требования
 
@@ -99,7 +99,7 @@
 
 Каталог пакета: `ocn_footer.ocmod`. Будущий репозиторий: `ruOpenCart/ocn-footer`.
 
-Общий код OCN (версия и совместимость, обновление, история и резервные копии, панель предпросмотра, меню «OCN») встроен копией из [ocn-kit](../kit/README.md): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
+Общий код OCN (версия и совместимость, обновление, история и резервные копии, панель предпросмотра, меню «OCN») встроен копией из [ocn-kit](https://github.com/ruOpenCart/ocn-kit): файлы `*/kit/*` и `system/library/kit/kit.json`. Не правьте их в пакете. Измените ocn-kit и встройте заново:
 
 ```text
 php ocn/kit/embed.php ocn/footer/ocn_footer.ocmod --live upload/extension/ocn_footer
