@@ -10,7 +10,7 @@
 >
 > Changes can hide contact details or footer links. Test the action on a test store first. Proceed on a live store only if you understand the consequences. Make an independent backup of the files and database before any destructive action.
 
-[Версия 1.0.0](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_footer.ocmod.zip`
+[Версия 1.0.1](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_footer.ocmod.zip`
 
 Подвал магазина из настроек: колонки штатных ссылок (информация, поддержка, дополнительно, личный кабинет), «О магазине» с логотипом, текстом и ссылкой, «Контакты» из настроек магазина, собственный копирайт. Тексты вводятся на каждом языке, порядок колонок задаётся стрелками, есть предпросмотр. Витрина без jQuery.
 
